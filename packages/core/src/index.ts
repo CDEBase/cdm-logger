@@ -1,5 +1,5 @@
-export {ILoggerFactory,ILoggerSettings,getLoggerOptions,makeLogger,getSettingsLevel} from "./core";
-export { getEnvironment } from "./getEnvironment";
-import * as CdmLogger from './interface';
+export {ILoggerFactory,ILoggerSettings,getLoggerOptions,makeLogger,getSettingsLevel} from "./core.js";
+export { getEnvironment } from "./getEnvironment.js";
+import * as CdmLogger from './interface.js';
 
 export { CdmLogger };

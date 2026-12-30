@@ -1,1 +1,1 @@
-export * from './logger-settings';
+export * from './logger-settings.js';
