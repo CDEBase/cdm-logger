@@ -1,5 +1,5 @@
 import Logger from 'pino';
-import { ILoggerSettings, makeLogger, getSettingsLevel } from '@cdm-logger/core';
+import { CdmLogger, ILoggerSettings, makeLogger, getSettingsLevel } from '@cdm-logger/core';
 
 export interface IConsoleLoggerSettings extends ILoggerSettings {
   /** defaults to short */
@@ -31,7 +31,7 @@ export function getConsoleStream(settings?: IConsoleLoggerSettings) {
 }
 
 export class ConsoleLogger {
-  static create(name: string | Object, settings?: IConsoleLoggerSettings) {
+  static create(name: string | Object, settings?: IConsoleLoggerSettings): CdmLogger.ILogger {
     return makeLogger(Logger, name, getConsoleStream(settings) as any);
   }
 }

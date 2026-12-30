@@ -1,5 +1,5 @@
 import type { LevelWithSilentOrString } from 'pino';
-import * as CdmLogger from './interface';
+import * as CdmLogger from './interface.js';
 
 export interface ILoggerFactory {
   create(): CdmLogger.ILogger;

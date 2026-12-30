@@ -1,6 +1,6 @@
-import { makeLogger, getConsoleStream, getLoggerOptions, getSettingsLevel, ClientLogger } from './client-logger';
+import { makeLogger, getConsoleStream, getLoggerOptions, getSettingsLevel, ClientLogger } from './client-logger.js';
 
-export { logger, getEnvironment } from './logger';
+export { logger, getEnvironment } from './logger.js';
 export {
     makeLogger, 
     getConsoleStream, 

@@ -1,7 +1,7 @@
 import Logger from 'pino';
 import * as path from 'path';
 import * as mkdirp from 'mkdirp';
-import { ILoggerSettings, makeLogger, getSettingsLevel } from '@cdm-logger/core';
+import { CdmLogger, ILoggerSettings, makeLogger, getSettingsLevel } from '@cdm-logger/core';
 
 export interface IFileLoggerSettings extends ILoggerSettings {
     /** defaults to short */
@@ -25,7 +25,7 @@ export function getFileLogStream(settings: IFileLoggerSettings, name: string) {
 }
 
 export class FileLogger {
-    static create(name: string | Object, settings?: IFileLoggerSettings) {
+    static create(name: string | Object, settings?: IFileLoggerSettings): CdmLogger.ILogger {
         return makeLogger(Logger, name, getFileLogStream(settings, name.toString()));
     }
 }

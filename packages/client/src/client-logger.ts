@@ -1,6 +1,6 @@
 import pino from 'pino/browser.js';
 import { CdmLogger } from '@cdm-logger/core';
-import { ILoggerSettings } from './interfaces';
+import { ILoggerSettings } from './interfaces/index.js';
 
 export function getSettingsLevel(settings: ILoggerSettings) {
     return settings.level || 'info';
